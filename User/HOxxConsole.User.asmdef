@@ -1,0 +1,25 @@
+{
+    "name": "HOxxConsole.User",
+    "rootNamespace": "",
+    "references": [
+        "GUID:56d98e0904dc87146abfdcdfe2ac5394",
+        "GUID:7c88a4a7926ee5145ad2dfa06f454c67",
+        "GUID:9341dc36b33c3984e97b22dac619ca50",
+        "GUID:3f80df5ace3b418fb1535be683e87e4f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.firstgeargames.fishnet",
+            "expression": "1.0.0",
+            "define": "FISHNET"
+        }
+    ],
+    "noEngineReferences": false
+}

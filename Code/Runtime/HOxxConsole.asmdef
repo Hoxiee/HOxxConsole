@@ -1,0 +1,39 @@
+{
+    "name": "HOxxConsole",
+    "rootNamespace": "",
+    "references": [
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:eec0964c48f6f4e40bc3ec2257ccf8c5",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:afe90e86c50ef014096aaccc78292b4b",
+        "GUID:3f80df5ace3b418fb1535be683e87e4f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "ENABLE_ESSENTIALS",
+        "ENABLE_TMP"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.ni-games.essentials",
+            "expression": "1.0.0",
+            "define": "ENABLE_ESSENTIALS"
+        },
+        {
+            "name": "com.unity.localization",
+            "expression": "1.5.0",
+            "define": "ENABLE_LOCALIZATION"
+        },
+        {
+            "name": "com.unity.textmeshpro",
+            "expression": "5.0.0",
+            "define": "ENABLE_TMP"
+        }
+    ],
+    "noEngineReferences": false
+}

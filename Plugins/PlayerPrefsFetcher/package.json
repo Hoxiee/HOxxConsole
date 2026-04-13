@@ -1,0 +1,22 @@
+﻿{
+    "name": "com.hoxxdev.ppfetcher",
+    "version": "1.0.0",
+    "displayName": "HOxxPlayerPrefs Fetcher",
+    "description": "A tool to get a list of all PlayerPrefs entries for most platforms.",
+    "unity": "2021.3",
+    "documentationUrl": "",
+    "dependencies": {},
+    "optionalDependencies": {
+        "com.hoxxdev.hoprefs": "1.0.0"
+    },
+    "keywords": [
+        "Prefs",
+        "PlayerPrefs",
+        "Player Preferences"
+    ],
+    "author": {
+        "name": "HoSHIZA",
+        "email": "hoshiza78@gmail.com",
+        "url": "https://github.com/HoSHIZA"
+    }
+}

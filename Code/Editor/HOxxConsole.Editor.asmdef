@@ -1,0 +1,18 @@
+{
+    "name": "HOxxConsole.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:56d98e0904dc87146abfdcdfe2ac5394"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
